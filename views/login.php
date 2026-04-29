@@ -1,0 +1,13 @@
+
+<link rel="stylesheet" href="views/style.css">
+
+<div class="container">
+    <div class="card">
+        <h2>Login</h2>
+        <form method="POST">
+            <input type="email" name="email" placeholder="Email">
+            <input type="password" name="password" placeholder="Password">
+            <button>Login</button>
+        </form>
+    </div>
+</div>

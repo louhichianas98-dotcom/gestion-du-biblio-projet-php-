@@ -1,0 +1,188 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* 🔹 Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    min-height: 100vh; /* 🔥 يسمح بالتمدد */
+}
+
+/* 🔹 Card */
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+    /* 🔥 الحل */
+    max-height: 80vh; 
+    overflow-y: auto;
+}
+
+/* 🔥 Scroll style (pro) */
+.card::-webkit-scrollbar {
+    width: 8px;
+}
+.card::-webkit-scrollbar-thumb {
+    background: #0984e3;
+    border-radius: 10px;
+}
+
+/* 🔹 Titles */
+h1, h2 {
+    text-align: center;
+    color: #444;
+}
+
+/* 🔹 Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, button {
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* 🔹 Button */
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+/* 🔹 Links */
+a {
+    text-decoration: none;
+    color: #667eea;
+    font-weight: bold;
+    margin: 5px;
+}
+
+a:hover {
+    color: #444;
+}
+
+/* 🔹 Books */
+.book {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+.book:hover {
+    transform: translateY(-3px);
+}
+
+/* 🔹 Images */
+.book img {
+    border-radius: 8px;
+    width: 60px;
+}
+
+/* 🔹 Navbar */
+.navbar {
+    background: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 10px;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 600px) {
+    .book {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* 🔹 Image preview */
+.preview {
+    margin-top: 10px;
+}
+
+.preview img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: none;
+}
+
+/* 🔹 Form animation */
+.form-card {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 🔹 Form title */
+.form-card h2 {
+    font-size: 22px;
+    color: #000;
+}
+
+/* 🔹 Button update */
+.form-card button {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+}
+
+.form-card button:hover {
+    opacity: 0.9;
+}
+
+/* 🔹 Form container */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* 🔥 الحل */
+    min-height: 100vh; /* بدل height */
+}
+
+.form-card input {
+    width: 100%;
+}
